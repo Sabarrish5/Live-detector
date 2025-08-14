@@ -20,7 +20,7 @@ class DXFOverlay:
         self.dxf_image = None
         self.dxf_template_gray = None
         self.scale = 1.0
-        self.color = (0, 255, 0)    
+        self.color = (0, 255, 0)
         self.position = (0, 0)
         self.dxf_path = None
         
